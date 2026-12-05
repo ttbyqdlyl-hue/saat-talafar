@@ -9,6 +9,30 @@
  },
  "products": [
   {
+   "id": "pmxb1jji9",
+   "name": "ساعة كاسيو رجالية كلاسيك بسوار جلد | CASIO Classic ⌚",
+   "price": 20000,
+   "old": 24000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "• سير بني (ميناء أبيض) • سير أسود (ميناء أسود)",
+   "short": "",
+   "desc": "• السوار: جلد طبيعي أنيق بنقشة التمساح مع خياطة متقنة وقفل فراشة معدني (Butterfly Clasp) محكم الإغلاق.\n• الهيكل: ستانلس ستيل مقاوم للصدأ باللون الفضي.\n• المميزات: نافذة لعرض التاريخ، زجاج مقاوم للخدش، ومقاومة للماء (Water Resistant).",
+   "badge": "قطعة مميزة",
+   "soldOut": false,
+   "images": [
+    "images/pmxb1jji9-mxb1ocwy0.jpg",
+    "images/pmxb1jji9-mxb1ocwy1.jpg",
+    "images/pmxb1jji9-mxb1ocwy2.jpg",
+    "images/pmxb1jji9-mxb1ocwy3.jpg"
+   ],
+   "thumb": "images/pmxb1jji9-mxb1ocwyt.jpg",
+   "updatedAt": "2026-12-05T23:29:31.753Z",
+   "createdAt": "2026-12-05T23:29:31.753Z"
+  },
+  {
    "id": "pmxb1ftea",
    "name": "ساعة سيتيزن رجالية بتصميم رياضي أنيق | CITIZEN Quartz",
    "price": 12000,
@@ -2649,5 +2673,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-05T23:25:38.487Z"
+ "updatedAt": "2026-12-05T23:29:37.197Z"
 }
