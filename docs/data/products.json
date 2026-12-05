@@ -9,6 +9,30 @@
  },
  "products": [
   {
+   "id": "pmxb1ftea",
+   "name": "ساعة سيتيزن رجالية بتصميم رياضي أنيق | CITIZEN Quartz",
+   "price": 12000,
+   "old": 16000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "• فضي - ميناء أسود • فضي - ميناء أزرق ثلجي (تيفاني/سماوي) • فضي - ميناء أزرق كحلي",
+   "short": "",
+   "desc": "• الحركة: كوارتز (Quartz) دقيقة وعملية.\n• الهيكل والسوار: ستانلس ستيل مقاوم للصدأ بتصميم عصري مدمج، مع قفل مخفي (Butterfly Clasp) محكم الإغلاق.\n• المميزات: نافذة لعرض التاريخ مع عدسة مكبرة لوضوح أعلى، ومقاومة للماء (Water Resistant)",
+   "badge": "الأكثر طلباً",
+   "soldOut": false,
+   "images": [
+    "images/pmxb1ftea-mxb1j8zz0.jpg",
+    "images/pmxb1ftea-mxb1j8zz1.jpg",
+    "images/pmxb1ftea-mxb1j8zz2.jpg",
+    "images/pmxb1ftea-mxb1j8zz3.jpg"
+   ],
+   "thumb": "images/pmxb1ftea-mxb1j8zzt.jpg",
+   "updatedAt": "2026-12-05T23:25:33.360Z",
+   "createdAt": "2026-12-05T23:25:33.360Z"
+  },
+  {
    "id": "pmxb1ayrz",
    "name": "ساعة كاسيو رجالية كلاسيك | CASIO MTS-RS100D ⌚",
    "price": 20000,
@@ -2625,5 +2649,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-05T23:22:45.274Z"
+ "updatedAt": "2026-12-05T23:25:38.487Z"
 }
