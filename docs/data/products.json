@@ -9,6 +9,31 @@
  },
  "products": [
   {
+   "id": "pmxb1ro12",
+   "name": "ساعة كاسيو رجالية رياضية مزدوجة العرض | CASIO Illuminator ⌚",
+   "price": 15000,
+   "old": 21000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "• أبيض (فضي) • أسود",
+   "short": "",
+   "desc": "نوع العرض: مزدوج (عقارب تقليدية + شاشة رقمية في الأسفل).\n• الهيكل والسوار: ستانلس ستيل مقاوم للصدأ باللون الفضي بتصميم رياضي قوي.\n• المميزات: إضاءة (Illuminator)، بطارية تدوم طويلاً (10 Year Battery)، حركة يابانية (Japan Movement)، ومقاومة للماء حتى عمق 50 متر (WR 50M)",
+   "badge": "كمية محدودة",
+   "soldOut": false,
+   "images": [
+    "images/pmxb1ro12-mxb1u2fi0.jpg",
+    "images/pmxb1ro12-mxb1u2fi1.jpg",
+    "images/pmxb1ro12-mxb1u2fi2.jpg",
+    "images/pmxb1ro12-mxb1u2fi3.jpg",
+    "images/pmxb1ro12-mxb1u2fi4.jpg"
+   ],
+   "thumb": "images/pmxb1ro12-mxb1u2fit.jpg",
+   "updatedAt": "2026-12-05T23:33:58.213Z",
+   "createdAt": "2026-12-05T23:33:58.213Z"
+  },
+  {
    "id": "pmxb1onab",
    "name": "ساعة باتيك فيليب رجالية فاخرة بسوار جلد | PATEK PHILIPPE Nau",
    "price": 18000,
@@ -2698,5 +2723,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-05T23:31:59.417Z"
+ "updatedAt": "2026-12-05T23:34:04.643Z"
 }
