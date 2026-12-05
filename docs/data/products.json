@@ -1744,7 +1744,7 @@
    "short": "",
    "desc": "هدية مميزة يجي مع بوكس وتغليف مرتبةً",
    "badge": "",
-   "soldOut": false,
+   "soldOut": true,
    "images": [
     "images/pmvvj8lg1-mvvj9tq70.jpg",
     "images/pmvvj8lg1-mvvj9tq71.jpg",
@@ -2723,5 +2723,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-05T23:38:05.152Z"
+ "updatedAt": "2026-12-05T23:38:18.861Z"
 }
