@@ -330,7 +330,7 @@
    "short": "",
    "desc": "طلاء تابت ضد الماء قفل فراشة سناتر شغالة",
    "badge": "",
-   "soldOut": false,
+   "soldOut": true,
    "images": [
     "images/pmw8hpmb2-mw8hrjam0.jpg",
     "images/pmw8hpmb2-mw8hrjam1.jpg",
@@ -2601,5 +2601,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-05T23:18:15.219Z"
+ "updatedAt": "2026-12-05T23:18:34.107Z"
 }
