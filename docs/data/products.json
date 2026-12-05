@@ -1078,7 +1078,7 @@
    "short": "",
    "desc": "",
    "badge": "",
-   "soldOut": false,
+   "soldOut": true,
    "images": [
     "images/pmvvk84lr-mvvk8x5m0.jpg",
     "images/pmvvk84lr-mvvk8x5m1.jpg",
@@ -2723,5 +2723,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-05T23:34:04.643Z"
+ "updatedAt": "2026-12-05T23:37:49.859Z"
 }
