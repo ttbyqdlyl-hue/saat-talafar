@@ -9,6 +9,31 @@
  },
  "products": [
   {
+   "id": "pmxb1onab",
+   "name": "ساعة باتيك فيليب رجالية فاخرة بسوار جلد | PATEK PHILIPPE Nau",
+   "price": 18000,
+   "old": 22000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "• سير بني (ميناء بني) • سير أسود (ميناء أبيض) • سير أسود (ميناء تيفاني) • سير أسود (ميناء أسود)",
+   "short": "",
+   "desc": "التصميم: هيكل ستانلس ستيل مصقول باللون الفضي بتصميم نوتيلوس الأيقوني وميناء مخطط أفقياً.\n• السوار: جلد فاخر بنقشة التمساح مع قفل معدني مميز يحمل شعار الماركة.\n• المميزات: مؤشر فرعي لطور القمر (Moonphase) عند الساعة 6، مع نافذة لعرض التاريخ عند الساعة 3",
+   "badge": "الأكثر طلباً",
+   "soldOut": false,
+   "images": [
+    "images/pmxb1onab-mxb1re6f0.jpg",
+    "images/pmxb1onab-mxb1re6f1.jpg",
+    "images/pmxb1onab-mxb1re6f2.jpg",
+    "images/pmxb1onab-mxb1re6f3.jpg",
+    "images/pmxb1onab-mxb1re6f4.jpg"
+   ],
+   "thumb": "images/pmxb1onab-mxb1re6ft.jpg",
+   "updatedAt": "2026-12-05T23:31:53.418Z",
+   "createdAt": "2026-12-05T23:31:53.418Z"
+  },
+  {
    "id": "pmxb1jji9",
    "name": "ساعة كاسيو رجالية كلاسيك بسوار جلد | CASIO Classic ⌚",
    "price": 20000,
@@ -2673,5 +2698,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-05T23:29:37.197Z"
+ "updatedAt": "2026-12-05T23:31:59.417Z"
 }
