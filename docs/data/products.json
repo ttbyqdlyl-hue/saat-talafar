@@ -9,6 +9,30 @@
  },
  "products": [
   {
+   "id": "pmxb1ayrz",
+   "name": "ساعة كاسيو رجالية كلاسيك | CASIO MTS-RS100D ⌚",
+   "price": 20000,
+   "old": 25000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "• أبيض (فضي) • أسود • أزرق كحلي",
+   "short": "",
+   "desc": "",
+   "badge": "",
+   "soldOut": false,
+   "images": [
+    "images/pmxb1ayrz-mxb1fjk30.jpg",
+    "images/pmxb1ayrz-mxb1fjk31.jpg",
+    "images/pmxb1ayrz-mxb1fjk32.jpg",
+    "images/pmxb1ayrz-mxb1fjk33.jpg"
+   ],
+   "thumb": "images/pmxb1ayrz-mxb1fjk3t.jpg",
+   "updatedAt": "2026-12-05T23:22:40.397Z",
+   "createdAt": "2026-12-05T23:22:40.397Z"
+  },
+  {
    "id": "pmwqtwerq",
    "name": "اومكس رجالي",
    "price": 5000,
@@ -2601,5 +2625,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-05T23:18:41.969Z"
+ "updatedAt": "2026-12-05T23:22:45.274Z"
 }
