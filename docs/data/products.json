@@ -21,7 +21,7 @@
    "short": "",
    "desc": "",
    "badge": "",
-   "soldOut": false,
+   "soldOut": true,
    "images": [
     "images/pmwqtwerq-mwqtx75k0.jpg",
     "images/pmwqtwerq-mwqtx75k1.jpg",
@@ -2601,5 +2601,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-11-21T19:57:10.134Z"
+ "updatedAt": "2026-12-05T23:18:15.219Z"
 }
