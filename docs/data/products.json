@@ -402,7 +402,7 @@
    "short": "",
    "desc": "",
    "badge": "",
-   "soldOut": false,
+   "soldOut": true,
    "images": [
     "images/pmvvl8deg-mvvl8uc30.jpg",
     "images/pmvvl8deg-mvvl8uc31.jpg",
@@ -2601,5 +2601,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-05T23:18:34.107Z"
+ "updatedAt": "2026-12-05T23:18:41.969Z"
 }
