@@ -9,6 +9,31 @@
  },
  "products": [
   {
+   "id": "pmxo2rxlu",
+   "name": "ساعة رولكس سبمارينر (Rolex Submariner Oysterflex Style)",
+   "price": 6000,
+   "old": 8000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "الذهبي الملكي مع سير أسود البني الشوكولاتة (Root Beer) الفضي الكلاسيكي مع سير أسود الأسود الفاخر مع سير أسود",
+   "short": "",
+   "desc": "التصميم والهيكل: هيكل معدني مصقول من الفولاذ المقاوم للصدأ (Stainless Steel) بلمسة فاخرة.\n• الإطار (Bezel): إطار مدرج بأرقام واضحة ومقاوم للخدش.\n• عرض التاريخ: نافذة للتاريخ عند الساعة 3 مزودة بعدسة مكبرة (Cyclops) لسهولة القراءة.\n• الوضوح في الظلام: عقارب ومؤشرات مضيئة (فوسفورية) للقراءة في الإضاءة المنخفضة.\n• السير (الحزام): سير مطاطي (سيليكون) ناعم وعالي الجودة بتصميم (Oysterflex) مريح جداً للاستخدام اليومي ولا يسبب التعرق.\n• مقاومة الماء: مناسبة للاستخدام اليومي، غسل اليدين، ورذاذ الماء الخفيف.",
+   "badge": "قطعة مميزة",
+   "soldOut": false,
+   "images": [
+    "images/pmxo2rxlu-mxo2uzea0.jpg",
+    "images/pmxo2rxlu-mxo2uzea1.jpg",
+    "images/pmxo2rxlu-mxo2uzea2.jpg",
+    "images/pmxo2rxlu-mxo2uzea3.jpg",
+    "images/pmxo2rxlu-mxo2uzea4.jpg"
+   ],
+   "thumb": "images/pmxo2rxlu-mxo2uzeat.jpg",
+   "updatedAt": "2026-12-15T02:23:40.803Z",
+   "createdAt": "2026-12-15T02:23:40.803Z"
+  },
+  {
    "id": "pmxo2ovo7",
    "name": "ساعة كاسيو جي شوك (Casio G-Shock Mudmaster)",
    "price": 9000,
@@ -2725,5 +2750,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-15T02:21:11.884Z"
+ "updatedAt": "2026-12-15T02:23:48.544Z"
 }
