@@ -9,6 +9,30 @@
  },
  "products": [
   {
+   "id": "pmxo37tew",
+   "name": "ساعة سيتيزن تسويوسا (Citizen Tsuyosa Quartz Style)",
+   "price": 12000,
+   "old": 14000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "فضي بمينا أسود: سوار وهيكل فضي لامع مع مينا أسود وعقارب فضية • فضي بمينا أزرق ثلجي (Ice Blue): سوار وهيكل فضي لامع",
+   "short": "",
+   "desc": "الحركة: كوارتز (Quartz) دقيقة وعملية للاستخدام اليومي المستمر\n• التصميم والتاج: هيكل انسيابي عصري مع تاج ضبط الوقت المدمج عند الساعة 4 لراحة أكبر على المعصم\n• عرض التاريخ: نافذة للتاريخ عند الساعة 3 مزودة بعدسة مكبرة (Cyclops) لسهولة القراءة\n• السوار والقفل: سوار معدني بتصميم (President) مصقول المقاوم للصدأ مع قفل فراشة مخفي (Butterfly Clasp) محكم وأنيق\n• الاستخدام: مثالية للدوام، المناسبات الرسمية، واللبس اليومي الراقي",
+   "badge": "الأكثر طلباً",
+   "soldOut": false,
+   "images": [
+    "images/pmxo37tew-mxo3amlm0.jpg",
+    "images/pmxo37tew-mxo3amlm1.jpg",
+    "images/pmxo37tew-mxo3amlm2.jpg",
+    "images/pmxo37tew-mxo3amlm3.jpg"
+   ],
+   "thumb": "images/pmxo37tew-mxo3amlmt.jpg",
+   "updatedAt": "2026-12-15T02:35:50.679Z",
+   "createdAt": "2026-12-15T02:35:50.679Z"
+  },
+  {
    "id": "pmxo358kt",
    "name": "ساعة دانيال كلاين بسير جلد (Daniel Klein Exclusive Leather)",
    "price": 110000,
@@ -2863,5 +2887,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-15T02:33:19.852Z"
+ "updatedAt": "2026-12-15T02:35:57.246Z"
 }
