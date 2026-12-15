@@ -9,6 +9,30 @@
  },
  "products": [
   {
+   "id": "pmxo2ovo7",
+   "name": "ساعة كاسيو جي شوك (Casio G-Shock Mudmaster)",
+   "price": 9000,
+   "old": 0,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "البيج الصحراوي  الأسود الكامل (Full Black) الأخضر الزيتي (العسكري",
+   "short": "",
+   "desc": "نظام العرض المزدوج (Dual Time): تجمع بين العقارب التناظرية والشاشة الرقمية لعرض الوقت بدقة.\n• مقاومة عالية: هيكل متين مقاوم للصدمات والاهتزازات والغبار والطين.\n• مقاومة الماء: مناسبة للاستخدام اليومي، الغسل، والأمطار (مقاومة لرذاذ الماء والغمر الخفيف).\n• إضاءة خلفية (LED Light): إضاءة واضحة لقراءة الشاشة الرقمية في الظلام بسهولة.",
+   "badge": "الأكثر طلباً",
+   "soldOut": false,
+   "images": [
+    "images/pmxo2ovo7-mxo2ro450.jpg",
+    "images/pmxo2ovo7-mxo2ro451.jpg",
+    "images/pmxo2ovo7-mxo2ro452.jpg",
+    "images/pmxo2ovo7-mxo2ro453.jpg"
+   ],
+   "thumb": "images/pmxo2ovo7-mxo2ro45t.jpg",
+   "updatedAt": "2026-12-15T02:21:06.092Z",
+   "createdAt": "2026-12-15T02:21:06.092Z"
+  },
+  {
    "id": "pmxb1ro12",
    "name": "ساعة كاسيو رجالية رياضية مزدوجة العرض | CASIO Illuminator ⌚",
    "price": 15000,
@@ -2701,5 +2725,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-05T23:38:34.150Z"
+ "updatedAt": "2026-12-15T02:21:11.884Z"
 }
