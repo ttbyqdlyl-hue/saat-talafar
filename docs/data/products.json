@@ -9,6 +9,29 @@
  },
  "products": [
   {
+   "id": "pmxo3e6qo",
+   "name": "ساعة كاسيو إيديفيس (Casio Edifice Sapphire Style)",
+   "price": 12000,
+   "old": 15000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "فضي بمينا أسود: هيكل وسوار فضي بلمسة مصقولة (Brushed Steel) مع مينا أسود وعقارب فضية مضيئة",
+   "short": "",
+   "desc": "الحركة: كوارتز (Quartz) دقيقة وعملية للاستخدام اليومي المستمر\n• التصميم والهيكل: إطار ثماني الأضلاع بتشطيب معدني مصقول أنيق مستوحى من الساعات الفاخرة\n• عرض التاريخ: نافذة للتاريخ عند الساعة 3\n• المتانة والحماية: زجاج مقاوم للخدش (Sapphire) ومقاومة للماء (Water Resistant) مع غطاء خلفي من الفولاذ المقاوم للصدأ (Stainless Steel)\n• السوار والقفل: سوار معدني مدمج أنيق مزود بقفل فراشة مخفي (Butterfly Clasp) محكم ومريح على المعصم",
+   "badge": "كمية محدودة",
+   "soldOut": false,
+   "images": [
+    "images/pmxo3e6qo-mxo3g5100.jpg",
+    "images/pmxo3e6qo-mxo3g5101.jpg",
+    "images/pmxo3e6qo-mxo3g5102.jpg"
+   ],
+   "thumb": "images/pmxo3e6qo-mxo3g510t.jpg",
+   "updatedAt": "2026-12-15T02:40:07.692Z",
+   "createdAt": "2026-12-15T02:40:07.692Z"
+  },
+  {
    "id": "pmxo3ax9v",
    "name": "ساعة كاسيو الكلاسيكية (Casio Sapphire Style)",
    "price": 18000,
@@ -2911,5 +2934,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-15T02:38:30.261Z"
+ "updatedAt": "2026-12-15T02:40:12.289Z"
 }
