@@ -9,6 +9,29 @@
  },
  "products": [
   {
+   "id": "pmxo2va5b",
+   "name": "ساعة أوليتر (Auliter Richard Mille Style)",
+   "price": 6000,
+   "old": 0,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "الأسود الكامل (Full Black): . • البرتقالي مع الأسود",
+   "short": "",
+   "desc": "التصميم: هيكل برميلي رياضي بمينا شفاف (Skeleton) يُظهر تفاصيل الحركة الداخلية.\n• السير (الحزام): سيليكون مطاطي ناعم، مرن، ومريح جداً للمعصم.\n• المتانة: مقاومة للاستخدام اليومي ورذاذ الماء الخفيف (Water Resistant) مع غطاء خلفي من الفولاذ المقاوم للصدأ (Stainless Steel).\n• الوزن: خفيفة وعملية تناسب اللبس اليومي والرياضي.",
+   "badge": "كمية محدودة",
+   "soldOut": false,
+   "images": [
+    "images/pmxo2va5b-mxo2xlfv0.jpg",
+    "images/pmxo2va5b-mxo2xlfv1.jpg",
+    "images/pmxo2va5b-mxo2xlfv2.jpg"
+   ],
+   "thumb": "images/pmxo2va5b-mxo2xlfvt.jpg",
+   "updatedAt": "2026-12-15T02:25:42.493Z",
+   "createdAt": "2026-12-15T02:25:42.493Z"
+  },
+  {
    "id": "pmxo2rxlu",
    "name": "ساعة رولكس سبمارينر (Rolex Submariner Oysterflex Style)",
    "price": 6000,
@@ -2750,5 +2773,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-15T02:23:48.544Z"
+ "updatedAt": "2026-12-15T02:25:47.032Z"
 }
