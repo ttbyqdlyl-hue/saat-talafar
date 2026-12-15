@@ -9,6 +9,30 @@
  },
  "products": [
   {
+   "id": "pmxo4ksb2",
+   "name": "ساعة ترند الويل",
+   "price": 8000,
+   "old": 16000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "",
+   "short": "",
+   "desc": "",
+   "badge": "الأكثر طلباً",
+   "soldOut": false,
+   "images": [
+    "images/pmxo4ksb2-mxo4lt6z0.jpg",
+    "images/pmxo4ksb2-mxo4lt6z1.jpg",
+    "images/pmxo4ksb2-mxo4lt6z2.jpg",
+    "images/pmxo4ksb2-mxo4lt6z3.jpg"
+   ],
+   "thumb": "images/pmxo4ksb2-mxo4lt6zt.jpg",
+   "updatedAt": "2026-12-15T03:12:31.989Z",
+   "createdAt": "2026-12-15T03:12:31.989Z"
+  },
+  {
    "id": "pmxo4jdwj",
    "name": "محفظة رجالي",
    "price": 2000,
@@ -3077,5 +3101,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-15T03:11:36.083Z"
+ "updatedAt": "2026-12-15T03:12:37.455Z"
 }
