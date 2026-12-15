@@ -1292,7 +1292,7 @@
    "short": "",
    "desc": "",
    "badge": "",
-   "soldOut": false,
+   "soldOut": true,
    "images": [
     "images/pmvvkfxij-mvvkh78u0.jpg",
     "images/pmvvkfxij-mvvkh78u1.jpg"
@@ -3101,5 +3101,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-15T03:13:36.983Z"
+ "updatedAt": "2026-12-15T03:13:54.909Z"
 }
