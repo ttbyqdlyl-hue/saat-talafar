@@ -9,6 +9,30 @@
  },
  "products": [
   {
+   "id": "pmxo3ax9v",
+   "name": "ساعة كاسيو الكلاسيكية (Casio Sapphire Style)",
+   "price": 18000,
+   "old": 25000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "فضي بمينا أبيض: سوار وهيكل فضي مع مينا أبيض ناعم وعقارب فضية • فضي بمينا كحلي (أزرق غامق): سوار وهيكل فضي مع مينا كحلي أ",
+   "short": "",
+   "desc": "الحركة: كوارتز (Quartz) دقيقة وعملية للاستخدام اليومي المستمر\n• عرض التاريخ: نافذة للتاريخ عند الساعة 3\n• المتانة والحماية: زجاج مقاوم للخدش (Sapphire) وهيكل معدني متين المقاوم للصدأ\n• السوار والقفل: سوار معدني بتصميم كلاسيكي مريح مع قفل أمان مزدوج (Fold-over Clasp with Safety)\n• الاستخدام: مناسبة للدوام، الجامعة، والمناسبات الرسمية واليومية",
+   "badge": "كمية محدودة",
+   "soldOut": false,
+   "images": [
+    "images/pmxo3ax9v-mxo3dx0q0.jpg",
+    "images/pmxo3ax9v-mxo3dx0q1.jpg",
+    "images/pmxo3ax9v-mxo3dx0q2.jpg",
+    "images/pmxo3ax9v-mxo3dx0q3.jpg"
+   ],
+   "thumb": "images/pmxo3ax9v-mxo3dx0qt.jpg",
+   "updatedAt": "2026-12-15T02:38:24.129Z",
+   "createdAt": "2026-12-15T02:38:24.129Z"
+  },
+  {
    "id": "pmxo37tew",
    "name": "ساعة سيتيزن تسويوسا (Citizen Tsuyosa Quartz Style)",
    "price": 12000,
@@ -2887,5 +2911,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-15T02:35:57.246Z"
+ "updatedAt": "2026-12-15T02:38:30.261Z"
 }
