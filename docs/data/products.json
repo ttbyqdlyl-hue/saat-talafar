@@ -9,6 +9,31 @@
  },
  "products": [
   {
+   "id": "pmxo4ohah",
+   "name": "رولكس",
+   "price": 5000,
+   "old": 6000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "",
+   "short": "",
+   "desc": "",
+   "badge": "",
+   "soldOut": false,
+   "images": [
+    "images/pmxo4ohah-mxo4pbo40.jpg",
+    "images/pmxo4ohah-mxo4pbo41.jpg",
+    "images/pmxo4ohah-mxo4pbo42.jpg",
+    "images/pmxo4ohah-mxo4pbo43.jpg",
+    "images/pmxo4ohah-mxo4pbo44.jpg"
+   ],
+   "thumb": "images/pmxo4ohah-mxo4pbo4t.jpg",
+   "updatedAt": "2026-12-15T03:15:15.732Z",
+   "createdAt": "2026-12-15T03:15:15.732Z"
+  },
+  {
    "id": "pmxo4ksb2",
    "name": "ساعة ترند الويل",
    "price": 8000,
@@ -3101,5 +3126,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-15T03:13:54.909Z"
+ "updatedAt": "2026-12-15T03:15:23.255Z"
 }
