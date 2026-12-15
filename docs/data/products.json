@@ -9,6 +9,30 @@
  },
  "products": [
   {
+   "id": "pmxo3kkse",
+   "name": "ساعة كاسيو إلومينيتور الرياضية (Casio Illuminator Field Styl",
+   "price": 10000,
+   "old": 12500,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "فضي مع سير أسود: هيكل فضي، مينا أسود، وسير قماشي أسود • أخضر زيتي (عسكري): هيكل زيتي، مينا أبيض، وسير قماشي زيتي",
+   "short": "",
+   "desc": "• نظام العرض المزدوج (Dual Time): تجمع بين العقارب التناظرية وشاشة رقمية سفلية لعرض الوقت والتاريخ\n• السير (الحزام): سير قماشي (نايلون) متين وخفيف مزود بلاصق (Velcro) وحلقة معدنية لسهولة التعديل والثبات العالي على المعصم\n• إضاءة خلفية (Illuminator): إضاءة واضحة لقراءة الشاشة في الظلام\n• وظائف متعددة: عرض التاريخ، منبه، وساعة إيقاف (Stopwatch)\n• المتانة: مقاومة للاستخدام اليومي ورذاذ الماء الخفيف (Water Resistant) ومثالية للرياضة، السفر، والأنشطة الخارجية",
+   "badge": "",
+   "soldOut": false,
+   "images": [
+    "images/pmxo3kkse-mxo3nmlu0.jpg",
+    "images/pmxo3kkse-mxo3nmlu1.jpg",
+    "images/pmxo3kkse-mxo3nmlu2.jpg",
+    "images/pmxo3kkse-mxo3nmlu3.jpg"
+   ],
+   "thumb": "images/pmxo3kkse-mxo3nmlut.jpg",
+   "updatedAt": "2026-12-15T02:45:57.159Z",
+   "createdAt": "2026-12-15T02:45:57.159Z"
+  },
+  {
    "id": "pmxo3gcz4",
    "name": "ساعة تيسو بي آر إكس (Tissot PRX Quartz Style)",
    "price": 11000,
@@ -2959,5 +2983,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-15T02:43:27.274Z"
+ "updatedAt": "2026-12-15T02:46:03.413Z"
 }
