@@ -9,6 +9,29 @@
  },
  "products": [
   {
+   "id": "pmxo4jdwj",
+   "name": "محفظة رجالي",
+   "price": 2000,
+   "old": 3000,
+   "cat": "wallet",
+   "gender": [
+    "men"
+   ],
+   "colors": "",
+   "short": "",
+   "desc": "",
+   "badge": "",
+   "soldOut": false,
+   "images": [
+    "images/pmxo4jdwj-mxo4khtq0.jpg",
+    "images/pmxo4jdwj-mxo4khtq1.jpg",
+    "images/pmxo4jdwj-mxo4khtq2.jpg"
+   ],
+   "thumb": "images/pmxo4jdwj-mxo4khtqt.jpg",
+   "updatedAt": "2026-12-15T03:11:30.550Z",
+   "createdAt": "2026-12-15T03:11:30.550Z"
+  },
+  {
    "id": "pmxo3tno5",
    "name": "ساعة باتيك فيليب الكلاسيكية المنقوشة بسير جلد (Patek Philipp",
    "price": 8000,
@@ -3054,5 +3077,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-15T02:52:32.664Z"
+ "updatedAt": "2026-12-15T03:11:36.083Z"
 }
