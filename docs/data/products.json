@@ -9,6 +9,30 @@
  },
  "products": [
   {
+   "id": "pmxo2xtwh",
+   "name": "ساعة باتيك فيليب نوتيلوس (Patek Philippe Nautilus Quartz Sty",
+   "price": 6000,
+   "old": 8000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "فضي بمينا أسود: سوار وهيكل فضي لامع مع مينا أسود مخطط • فضي بمينا أزرق: سوار وهيكل فضي لامع مع مينا أزرق مخطط • أسود",
+   "short": "",
+   "desc": "الحركة: كوارتز (Quartz) دقيقة وعملية للاستخدام اليومي المستمر\n• التصميم والمينا: هيكل ثماني الأضلاع مستوحى من نوتيلوس مع مينا مخطط أفقياً وعقارب ومؤشرات مضيئة\n• عرض التاريخ: نافذة تاريخ واضحة عند الساعة 3\n• السوار: سوار معدني متكامل (Integrated Bracelet) أنيق ومريح على المعصم\n• الاستخدام: مناسبة للمناسبات الرسمية، الدوام، واللبس اليومي الأنيق",
+   "badge": "الأكثر طلباً",
+   "soldOut": false,
+   "images": [
+    "images/pmxo2xtwh-mxo30abo0.jpg",
+    "images/pmxo2xtwh-mxo30abo1.jpg",
+    "images/pmxo2xtwh-mxo30abo2.jpg",
+    "images/pmxo2xtwh-mxo30abo3.jpg"
+   ],
+   "thumb": "images/pmxo2xtwh-mxo30abot.jpg",
+   "updatedAt": "2026-12-15T02:27:48.220Z",
+   "createdAt": "2026-12-15T02:27:48.220Z"
+  },
+  {
    "id": "pmxo2va5b",
    "name": "ساعة أوليتر (Auliter Richard Mille Style)",
    "price": 6000,
@@ -2773,5 +2797,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-15T02:25:47.032Z"
+ "updatedAt": "2026-12-15T02:27:53.595Z"
 }
