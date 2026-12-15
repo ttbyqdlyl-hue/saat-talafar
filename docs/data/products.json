@@ -9,6 +9,31 @@
  },
  "products": [
   {
+   "id": "pmxo3gcz4",
+   "name": "ساعة تيسو بي آر إكس (Tissot PRX Quartz Style)",
+   "price": 11000,
+   "old": 14000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "فضي بإطار ذهبي روز ومينا فضي: فضي بمينا أزرق ثلجي (Ice Blue) فضي بمينا أسود: سوار وهيكل فضي مصقول مع مينا أسود كلاسيكي",
+   "short": "",
+   "desc": "• الحركة: كوارتز (Quartz) دقيقة وعملية للاستخدام اليومي المستمر\n• عرض اليوم والتاريخ: نافذة مزدوجة عند الساعة 3 تعرض اليوم (بالعربية أو الإنجليزية) والتاريخ بوضوح\n• التصميم والسوار: هيكل نحيف مع سوار معدني متكامل (Integrated Bracelet) بتشطيب مصقول المقاوم للصدأ ومريح جداً على المعصم\n• الوضوح في الظلام: عقارب ومؤشرات مزودة بطبقة مضيئة للقراءة في الإضاءة المنخفضة\n• الاستخدام: مناسبة للمناسبات الرسمية، الدوام، واللبس اليومي الأنيق",
+   "badge": "الأكثر طلباً",
+   "soldOut": false,
+   "images": [
+    "images/pmxo3gcz4-mxo3k9eq0.jpg",
+    "images/pmxo3gcz4-mxo3k9eq1.jpg",
+    "images/pmxo3gcz4-mxo3k9eq2.jpg",
+    "images/pmxo3gcz4-mxo3k9eq3.jpg",
+    "images/pmxo3gcz4-mxo3k9eq4.jpg"
+   ],
+   "thumb": "images/pmxo3gcz4-mxo3k9eqt.jpg",
+   "updatedAt": "2026-12-15T02:43:20.247Z",
+   "createdAt": "2026-12-15T02:43:20.247Z"
+  },
+  {
    "id": "pmxo3e6qo",
    "name": "ساعة كاسيو إيديفيس (Casio Edifice Sapphire Style)",
    "price": 12000,
@@ -2934,5 +2959,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-15T02:40:12.289Z"
+ "updatedAt": "2026-12-15T02:43:27.274Z"
 }
