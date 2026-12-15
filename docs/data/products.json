@@ -9,6 +9,31 @@
  },
  "products": [
   {
+   "id": "pmxo4pm3l",
+   "name": "رولكس",
+   "price": 5000,
+   "old": 6000,
+   "cat": "watch",
+   "gender": [
+    "men"
+   ],
+   "colors": "",
+   "short": "",
+   "desc": "",
+   "badge": "",
+   "soldOut": false,
+   "images": [
+    "images/pmxo4pm3l-mxo4qcst0.jpg",
+    "images/pmxo4pm3l-mxo4qcst1.jpg",
+    "images/pmxo4pm3l-mxo4qcst2.jpg",
+    "images/pmxo4pm3l-mxo4qcst3.jpg",
+    "images/pmxo4pm3l-mxo4qcst4.jpg"
+   ],
+   "thumb": "images/pmxo4pm3l-mxo4qcstt.jpg",
+   "updatedAt": "2026-12-15T03:16:03.848Z",
+   "createdAt": "2026-12-15T03:16:03.848Z"
+  },
+  {
    "id": "pmxo4ohah",
    "name": "رولكس",
    "price": 5000,
@@ -3126,5 +3151,5 @@
    "createdAt": "2026-10-25T13:19:17.130Z"
   }
  ],
- "updatedAt": "2026-12-15T03:15:23.255Z"
+ "updatedAt": "2026-12-15T03:16:10.205Z"
 }
